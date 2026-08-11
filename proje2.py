@@ -52,6 +52,22 @@ def gorev_tamamla(gorevler):
     except ValueError:
         print("Lütfen bir sayı girin.")
 
+def gorev_sil(gorevler):
+    gorevleri_listele(gorevler)
+    if not gorevler:
+        return
+
+    try:
+        secim = int(input("\nSilmek istediğiniz görevin numarasını girin: "))
+        if 1 <= secim <= len(gorevler):
+            silinen = gorevler.pop(secim - 1)
+            gorevleri_kaydet(gorevler)
+            print(f"'{silinen}' listeden silindi ve dosya güncellendi.")
+        else:
+            print("Geçersiz bir numara girdiniz.")
+    except ValueError:
+        print("Lütfen bir sayı girin.")
+
 def ana_menu():
     gorevler = gorevleri_yukle()
 
@@ -60,9 +76,10 @@ def ana_menu():
         print("1. Görevleri Listele")
         print("2. Görev Ekle")
         print("3. Görevi Tamamlandı İşaretle")
-        print("4. Çıkış")
+        print("4. Görev Sil")
+        print("5. Çıkış")
 
-        secim = input("Seçiminiz (1-4): ").strip()
+        secim = input("Seçiminiz (1-5): ").strip()
 
         if secim == "1":
             gorevleri_listele(gorevler)
@@ -71,6 +88,8 @@ def ana_menu():
         elif secim == "3":
             gorev_tamamla(gorevler)
         elif secim == "4":
+            gorev_sil(gorevler)
+        elif secim == "5":
             print("Program kapatılıyor.")
             break
         else:
