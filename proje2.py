@@ -18,7 +18,25 @@ def gorevleri_listele(gorevler):
     for idx, gorev in enumerate(gorevler, start=1):
         print(f"{idx}. {gorev}")
 
+def gorev_tamamla(gorevler):
+    gorevleri_listele(gorevler)
+    if not gorevler:
+        return
 
+    try:
+        secim = int(input("\nTamamlanan görevin numarasını girin: "))
+        if 1 <= secim <= len(gorevler):
+            index = secim - 1
+            if "[ ]" in gorevler[index]:
+                gorevler[index] = gorevler[index].replace("[ ]", "[X]", 1)
+                gorevleri_kaydet(gorevler)
+                print("Görev tamamlandı [X] olarak işaretlendi!")
+            else:
+                print("Bu görev zaten tamamlanmış.")
+        else:
+            print("Geçersiz bir numara girdiniz.")
+    except ValueError:
+        print("Lütfen bir sayı girin.")
 
 def ana_menu():
     gorevler = gorevleri_yukle()
@@ -44,5 +62,4 @@ def ana_menu():
         else:
             print("Geçersiz seçim, lütfen 1-4 arasında bir sayı girin.")
 
-# Programı başlatmak için ana_menu() fonksiyonunu doğrudan çağırıyoruz:
 ana_menu()
