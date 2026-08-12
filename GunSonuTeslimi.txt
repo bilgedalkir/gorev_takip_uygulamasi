@@ -1,0 +1,21 @@
+Ad Soyad: Hatice Bilge Dalkır
+
+Proje Adı: proje2.py
+
+Kullanılan branchler:
+  feature-dosya-kayit
+* feature-gorev-silme
+  feature-gorev-tamamlama
+  master
+
+Commit Sayısı: 4 commit;
+4c556c7 (HEAD -> feature-gorev-silme) Görev silme özelliği eklendi
+ad5f8bc (master, feature-dosya-kayit) Görevleri dosyaya kaydetme özelliği eklendi
+74bc864 (feature-gorev-tamamlama) Görev tamamlama özelliği eklendi
+759587a Görev takip uygulaması temel hali oluşturuldu
+
+Merge yapıldı mı: 3 defa yapıldı.
+
+Eklenen ekstra özellik: Görev silme özelliği
+
+Zorlandığım kısım: git kısmından çok python projesini yazarken zorlandım. Python pratiğini azalttığım için olduğunu düşünüyorum.

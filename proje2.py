@@ -1,17 +1,17 @@
 def gorevleri_yukle():
     gorevler = []
     try:
-        with open("gorevler.txt", "r", encoding="utf-8") as dosya:
-            for satir in dosya:
+        with open("gorevler.txt", "r", encoding="utf-8") as file:
+            for satir in file:
                 gorevler.append(satir.strip())
     except FileNotFoundError:
         pass
     return gorevler
 
 def gorevleri_kaydet(gorevler):
-    with open("gorevler.txt", "w", encoding="utf-8") as dosya:
+    with open("gorevler.txt", "w", encoding="utf-8") as file:
         for gorev in gorevler:
-            dosya.write(gorev + "\n")
+            file.write(gorev + "\n")
 
 
 def gorev_ekle(gorevler):
@@ -19,7 +19,7 @@ def gorev_ekle(gorevler):
     if baslik:
         gorevler.append(f"[ ] {baslik}")
         gorevleri_kaydet(gorevler)
-        print(f"✓ '{baslik}' başarıyla eklendi.")
+        print(f"'{baslik}' başarıyla eklendi.")
     else:
         print("✗ Görev başlığı boş olamaz.")
 

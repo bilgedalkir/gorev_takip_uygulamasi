@@ -1,0 +1,9 @@
+1. git merge, branch ile master'ı birleştirmemizi sağlar.
+
+2. git diff; projedeki commitler, branch'lar veya dosyalar arasındaki farkları ve yapılan satır bazlı değişiklikleri gösterir.
+
+3.git restore, commit atmadığımız zamanlarda geriye gitmeyi sağlar.
+
+4.Branch üzerinde özellik geliştirmek ana projede değişikliğe sebep olmadığı için, farklı varyasyonlar denememize olanak sağladığı için güvenlidir.
+
+5. Commit edilmeyen değişiklikler Git tarafından henüz kaydedilmediği için tek bir hatalı komutta veya çakışmada geri döndürülemeyecek şekilde tamamen kaybolabilir.
