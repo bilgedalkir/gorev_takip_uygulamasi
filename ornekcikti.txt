@@ -1,0 +1,121 @@
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 1
+
+Listenizde henüz görev bulunmuyor.
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 2
+
+Eklemek istediğiniz görevi yazın: python öğren
+'python öğren' başarıyla eklendi.
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 2
+
+Eklemek istediğiniz görevi yazın: github'a proje yükle
+'github'a proje yükle' başarıyla eklendi.
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 2
+
+Eklemek istediğiniz görevi yazın: c++ alıştırma yap
+'c++ alıştırma yap' başarıyla eklendi.
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 1
+
+=== GÖREV LİSTESİ ===
+1. [ ] python öğren
+2. [ ] github'a proje yükle
+3. [ ] c++ alıştırma yap
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 3
+
+=== GÖREV LİSTESİ ===
+1. [ ] python öğren
+2. [ ] github'a proje yükle
+3. [ ] c++ alıştırma yap
+
+Tamamlanan görevin numarasını girin: 2
+Görev tamamlandı [X] olarak işaretlendi!
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 1
+
+=== GÖREV LİSTESİ ===
+1. [ ] python öğren
+2. [X] github'a proje yükle
+3. [ ] c++ alıştırma yap
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 4
+
+=== GÖREV LİSTESİ ===
+1. [ ] python öğren
+2. [X] github'a proje yükle
+3. [ ] c++ alıştırma yap
+
+Silmek istediğiniz görevin numarasını girin: 3
+'[ ] c++ alıştırma yap' listeden silindi ve dosya güncellendi.
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 1
+
+=== GÖREV LİSTESİ ===
+1. [ ] python öğren
+2. [X] github'a proje yükle
+
+--- Yapılacaklar Listesi ---
+1. Görevleri Listele
+2. Görev Ekle
+3. Görevi Tamamlandı İşaretle
+4. Görev Sil
+5. Çıkış
+Seçiminiz (1-5): 5
+Program kapatılıyor.
